@@ -1,2 +1,3 @@
-version: BETA
-note: How do you have this?
+version: BETA_prerelease
+version notes:
+  how do you have this?
