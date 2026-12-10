@@ -1,4 +1,4 @@
-<size=40>Latest version:1.0
+<size=40>Latest version: 1.0
 
 <size=40>Update notes:
   <size=32>1.0 launch! yay! we have:
